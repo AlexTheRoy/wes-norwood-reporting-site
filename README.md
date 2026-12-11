@@ -2,7 +2,7 @@
 
 Static client reporting site for Wes Norwood Insurance Agency LLC (GOAL account #777), deployed on Vercel.
 
-- `index.html`: hub with Campaign Reports and Website & Research
+- `index.html`: story-first hub. Headline result, spend-to-policies strip, three findings and next steps, then the Campaign Reports and Website & Research report links
 - `Wes-Norwood-*-Since-Launch-11-16-26.html`: Campaign Overview, Auto and Home reports, Feb 10 through Nov 16, 2026
 - `Wes-Norwood-Monthly-Sales-by-Source-11-16-26.html`: leads, spend, quotes and sales by month, source and ad channel
 - `Wes-Norwood-Source-ZIP-Sales-11-16-26.html` and `Wes-Norwood-ZIP-Sales-11-16-26.csv`: quotes and sales by source, ad channel, county and ZIP
