@@ -11,3 +11,7 @@ Static client reporting site for Wes Norwood Insurance Agency LLC (GOAL account 
 - `vercel.json`: clean URLs, security headers, noindex, and redirects from the 11-02-26 and 11-03-26 report URLs to the current ones
 
 No build step. Push to `main` and Vercel redeploys.
+
+## Update since Nov 16 (12-15-26)
+
+`Wes-Norwood-Update-Since-Nov-16-12-15-26.html` adds the Nov 23 and Dec 11 Lead Manager exports, the Dec 11 Agency Zoom sold list, and GOAL leads, spend and inbound calls through Dec 15. The other report pages still cover Feb 10 through Nov 16. The hub headline uses the updated since-launch totals (112 sales, 188 items); the funnel card on the hub stays at the Nov 16 review.
